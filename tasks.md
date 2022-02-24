@@ -5,10 +5,10 @@
 | name              | div | push issue | done |
 |-------------------|-----|------------|------|
 | Styled light mode | CSS | Done       | x    |
-| Topics            | JS  | x          | x    |
-| ScrollSpy         | CSS | x          | x    |
-| GitHub API        | CSS | x          | x    |
-| DockerHub API     | CSS | x          | x    |
+| Topics            | JS  | Done       | x    |
+| ScrollSpy         | CSS | Done       | x    |
+| GitHub API        | CSS | Done       | x    |
+| DockerHub API     | CSS | Done       | x    |
 
 ## Entries
 
@@ -22,7 +22,7 @@
 - [ ] Makefile
 - [ ] gip
 - [ ] vpnInfo
-- [ ] Docker Dick used
+- [ ] Docker Disk used
 - [ ] airport
 - [ ] ArpScan
 - [ ] MT Hack
